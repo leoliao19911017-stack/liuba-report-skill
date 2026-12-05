@@ -1,0 +1,4 @@
+interface:
+  display_name: "liuba report skill"
+  short_description: "每天定时收集工作进展，按周、按月整理重点和可验收目标，发草稿确认"
+  default_prompt: "用 $liuba-report-skill 设置我的周报和月报，先一起确认模板和提醒时间。"
